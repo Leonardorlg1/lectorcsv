@@ -1,0 +1,14 @@
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\bin\Debug\net10.0\lectorCSV.exe
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\bin\Debug\net10.0\lectorCSV.deps.json
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\bin\Debug\net10.0\lectorCSV.runtimeconfig.json
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\bin\Debug\net10.0\lectorCSV.dll
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\bin\Debug\net10.0\lectorCSV.pdb
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\obj\Debug\net10.0\lectorCSV.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\obj\Debug\net10.0\lectorCSV.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\obj\Debug\net10.0\lectorCSV.AssemblyInfo.cs
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\obj\Debug\net10.0\lectorCSV.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\obj\Debug\net10.0\lectorCSV.dll
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\obj\Debug\net10.0\refint\lectorCSV.dll
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\obj\Debug\net10.0\lectorCSV.pdb
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\obj\Debug\net10.0\lectorCSV.genruntimeconfig.cache
+C:\Users\usuario\Desktop\proyecto2\lectorCSV\obj\Debug\net10.0\ref\lectorCSV.dll
